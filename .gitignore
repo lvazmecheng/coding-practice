@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# C++ compiled binaries and build directories
+*.o
+*.out
+*.exe
+*.app
+build/
+cmake-build-debug/
+
+# SQL local databases and temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+
+# MATLAB autosaves and temporary files
+*.asv
+*.m~
+*.mex*
+slprj/
+
+# Virtual environments & IDEs
+.venv/
+.vscode/
+.idea/
